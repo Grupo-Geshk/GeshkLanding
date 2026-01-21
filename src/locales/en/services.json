@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "title": "Tailored technology solutions",
+    "subtitle": "We build custom software and SaaS products focused on business value, speed, and reliability.",
+    "cta_contact": "Book a meeting",
+    "cta_projects": "See projects",
+    "service": "Services",
+    "servicedesc": "From product development as a service to custom software, we have the capability to successfully take your project to production, using the best practices and current technologies. We advise you on choosing the right approach based on your needs.",
+    "feature1": "Web Development",
+    "feature2": "Mobile Development",
+    "feature3": "Cloud Solutions"
+
+  },
+  "categories": [
+    { "slug": "saas", "title": "Custom SaaS", "desc": "Modular SaaS ready to scale and monetize." },
+    { "slug": "custom-dev", "title": "Bespoke software", "desc": "Internal systems, portals, automations and APIs." },
+    { "slug": "ecommerce", "title": "E-commerce & integrations", "desc": "Catalog, payments, logistics, ERP/CRM and gateways." },
+    { "slug": "cloud-devops", "title": "Cloud & DevOps", "desc": "Infra, CI/CD, observability and cost control." },
+    { "slug": "data-dash", "title": "Data & dashboards", "desc": "Actionable KPIs, ops panels and analytics." },
+    { "slug": "care", "title": "Care & support", "desc": "Roadmap, continuous improvements, security and performance." }
+  ],
+  "method": {
+    "title": "Our method",
+    "steps": [
+      { "k": "discover", "title": "Discover", "desc": "Clarify goals, risks and success metrics." },
+      { "k": "design", "title": "Design", "desc": "Architecture, UX and deliverable-based scope." },
+      { "k": "build", "title": "Build", "desc": "Short sprints, frequent demos and continuous QA." },
+      { "k": "launch", "title": "Launch", "desc": "Controlled release, monitoring and support." },
+      { "k": "evolve", "title": "Evolve", "desc": "Iterate using metrics and real feedback." }
+    ]
+  },
+  "value": {
+    "title": "Which service to choose?",
+    "webapp": {
+      "title": "Web Applications | GESHK",
+      "market": "If you are a company that wants to take it step by step with your digital transformation, this solution adapts to your specific needs, with low initial investment and high scalability.",
+      "description": "This solution adapts to your specific needs, ensuring that most devices are connected. From product development as a service to custom software, we have the capability to successfully take your project to production."
+    },
+    "mobile": {
+      "title": "Mobile Applications | GESHK",
+      "market": "If you are a company that wants to take it step by step with your digital transformation, this solution adapts to your specific needs, with low initial investment and high scalability.",
+      "description": "This solution adapts to your specific needs, ensuring that most devices are connected. From product development as a service to custom software, we have the capability to successfully take your project to production."
+    },
+    "website": {
+      "title": "Websites | GESHK",
+      "market": "If you are a company that wants to take it step by step with your digital transformation, this solution adapts to your specific needs, with low initial investment and high scalability.",
+      "description": "This solution adapts to your specific needs, ensuring that most devices are connected. From product development as a service to custom software, we have the capability to successfully take your project to production."
+    },
+    "ai": {
+      "title": "Artificial Intelligence & Automation | GESHK",
+      "market": "If you are a company that wants to take it step by step with your digital transformation, this solution adapts to your specific needs, with low initial investment and high scalability.",
+      "description": "This solution adapts to your specific needs, ensuring that most devices are connected. From product development as a service to custom software, we have the capability to successfully take your project to production."
+    }
+  },
+  "cta": {
+    "title": "Ready to start?",
+    "subtitle": "Let’s schedule a call to map scope and impact.",
+    "contact": "Talk to the team",
+    "services": "See work packages"
+  }
+}

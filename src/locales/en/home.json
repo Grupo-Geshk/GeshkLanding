@@ -1,0 +1,140 @@
+{
+  "hero_title_1": "Custom software for SMEs and startups in ",
+  "hero_title_span": "Latin America",
+  "hero_desc": "We launch MVPs in 6–8 weeks and integrate inventory, and reporting in the cloud. Faster, more secure, and scalable operations.",
+  "cta_services": "Services",
+  "cta_contact": "Whatsapp",
+
+  "clients_title": "Our Clients",
+
+  "ac_title": "AutoClient",
+  "ac_subtitle": "System for Workshops",
+  "ac_cta": "See more",
+  "ac_description": "AutoClient is our flagship product designed for automotive workshops in Latin America. It allows for quick, secure management of customers, vehicles, and services from any device.",
+  "ac_list1": "Quick registration from PC, tablet, or mobile.",
+  "ac_list2": "Online portal for customers with service history.",
+  "ac_list3": "Real-time reports and metrics for better management.",
+  "why": {
+    "title": "Why to choose",
+    "title_span": "GESHK?",
+    "desc": "At Geshk, we work fast and with quality, step by step we help you digitize and optimize your operations with custom software.",
+    "desc1": "You don't have to take a leap into the unknown, we work with goals and show you progress every week, because if you don't see it, it doesn't exist."
+  },
+  "products_title": "Other products",
+  "products_subtitle": "Public demos are coming soon, so you can try our products.",
+  "products_cta": "See more",
+  "products_badge_soon": "Coming soon",
+  "products_badge_ready": "Available",
+
+  "ac_short": "Manage customers, vehicles, and services for workshops.",
+
+  "sitag_desc": "Traceability and operations for cattle farms (lots, weights, sales, and metrics).",
+  "inv_desc": "Multi-site inventory with low-stock alerts, transfers, and exportable reports.",
+
+  "target_audience": {
+    "title": "Who do we work for?",
+    "subtitle": "We transform operations for companies in Latin America that need functional software, without excessive costs or months of waiting.",
+    "audiences": [
+      {
+        "icon": "Wrench",
+        "title": "Automotive workshops",
+        "description": "Manage customers, vehicles, and services with a web portal for clients."
+      },
+      {
+        "icon": "Trees",
+        "title": "Cattle farms",
+        "description": "Traceability of lots, weighing, veterinary services, and sales."
+      },
+      {
+        "icon": "Store",
+        "title": "Multi-site businesses",
+        "description": "Real-time inventory, warehouse transfers, and reports."
+      },
+      {
+        "icon": "Factory",
+        "title": "Complex operations",
+        "description": "Custom software for unique processes not covered by generic systems."
+      }
+    ]
+  },
+
+  "problems_solution": {
+    "title": "What problems do we solve?",
+    "badge_problem": "Problem",
+    "badge_solution": "Solution",
+    "problems": [
+      {
+        "problem": "Manual operations with Excel and paper",
+        "solution": "Cloud software accessible from any device"
+      },
+      {
+        "problem": "Months of development without seeing results",
+        "solution": "Weekly deliveries, you see real progress"
+      },
+      {
+        "problem": "Generic systems that don't fit",
+        "solution": "Software designed for your specific operation"
+      },
+      {
+        "problem": "High and inflexible budgets",
+        "solution": "Work in phases, invest according to your capacity"
+      }
+    ]
+  },
+
+  "how_we_work": {
+    "title": "How do we work?",
+    "subtitle": "Clear process, fast deliveries, no surprises.",
+    "steps": [
+      {
+        "title": "Initial conversation",
+        "description": "We define your needs and scope in a 30-minute video call."
+      },
+      {
+        "title": "Proposal and start",
+        "description": "You receive a budget and work plan. We start in days."
+      },
+      {
+        "title": "Weekly deliveries",
+        "description": "You see progress every week. We adjust along the way."
+      },
+      {
+        "title": "Launch",
+        "description": "Product ready in 6-8 weeks. Ongoing support included."
+      }
+    ]
+  },
+
+  "what_makes_different": {
+    "title": "What makes us different?",
+    "differentiators": [
+      {
+        "icon": "Zap",
+        "title": "Real speed: 6-8 weeks",
+        "description": "Not months or years. Functional deliveries from week 2."
+      },
+      {
+        "icon": "Eye",
+        "title": "Total transparency",
+        "description": "You see progress every week. If you don't see it, it doesn't exist."
+      },
+      {
+        "icon": "Target",
+        "title": "Latin America specialization",
+        "description": "We understand local operations, schedules, and work culture."
+      },
+      {
+        "icon": "Shield",
+        "title": "No fine print",
+        "description": "Clear budgets, no hidden costs or contractual ties."
+      }
+    ]
+  },
+
+  "cta_section": {
+    "title": "Ready to digitize your operation?",
+    "subtitle": "Schedule a 30-minute conversation with no commitment. We'll show you how we can help.",
+    "cta_whatsapp": "Talk on WhatsApp",
+    "cta_contact": "Send message"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "services": "Servicios",
+    "contact": "Contacto"
+  },
+  "terminal": {
+    "line1": "git clone https://github.com/grupogeshk/your-app.git",
+    "line2": "cd your-app && pnpm i",
+    "line3": "pnpm run dev",
+    "line4": "deploying to Netlify…",
+    "line5": "done — preview ready",
+    "line6": "open https://grupogeshk.com",
+    "title": "geshk@cloud:~/build"
+  }
+}

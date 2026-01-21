@@ -1,0 +1,40 @@
+{
+    "hero": {
+      "title": "Contact",
+      "tagline": "Tell us about your idea or challenge—let’s see how we can help."
+    },
+    "primaryOffice": {
+      "title": "Head office",
+      "address": ["Universidad Tecnologica, David, Chiriquí, Panamá"],
+      "hours": "Mon–Fri 9:00–18:00",
+      "phone": "+507 6341-0049",
+      "email": "info@grupogeshk.com"
+    },
+    "map": {
+      "title": "Where to find us",
+      "src": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4020.9991378378454!2d-82.4417723096534!3d8.422499001894344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa59d9a9f7181e7%3A0x19e201c38b1369e3!2sUniversidad%20Tecnol%C3%B3gica%20de%20Panam%C3%A1%20Centro%20Regional%20de%20Chiriqu%C3%AD!5e0!3m2!1ses!2spa!4v1756159992131!5m2!1ses!2spa"
+    },
+    "social": {
+      "title": "Follow us",
+      "items": [
+        { "k": "github", "label": "GitHub", "href": "https://github.com/Grupo-Geshk" },
+        { "k": "linkedin", "label": "LinkedIn", "href": "https://www.linkedin.com/in/grupo-geshk-21420735b" }
+      ]
+    },
+    "cta": {
+      "whatsapp": "Chat on WhatsApp",
+      "whatsappHref": "https://wa.me/50763410049?text=Hi%20GESHK%2C%20I%20want%20to%20talk%20about%20a%20project."
+    },
+    "form": {
+  "title": "Get in touch",
+  "subtitle": "We're here to help. Fill out the form and we'll get back to you soon.",
+  "name": { "label": "Name", "placeholder": "Your full name" },
+  "email": { "label": "Email", "placeholder": "your@email.com" },
+  "subject": { "label": "Subject", "placeholder": "What would you like to discuss?" },
+  "message": { "label": "Message", "placeholder": "Type your message here…" },
+  "submit": "Send message",
+  "success": "Thank you for reaching out! We'll get back to you soon."
+}
+
+  
+}

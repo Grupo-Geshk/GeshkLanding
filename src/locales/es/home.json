@@ -1,0 +1,140 @@
+{
+  "hero_title_1": "Programas a medida para todo tipo de empresas en",
+  "hero_title_span": "Latinoamérica",
+  "hero_desc": "Lanzamos productos en 6–8 semanas e integramos inventario y reportes en la nube. Operaciones más rápidas, seguras y escalables.",
+  "cta_services": "Ver servicios",
+  "cta_contact": "Whatsapp",
+
+  "clients_title": "Confían en nosotros",
+
+  "ac_title": "AutoClient",
+  "ac_subtitle": "Sistema para Talleres",
+  "ac_cta": "Ver más",
+  "ac_description": "AutoClient es nuestro producto estrella diseñado para talleres automotrices en Latinoamérica. Permite llevar el control de clientes, vehículos y servicios de forma rápida, segura y desde cualquier dispositivo.",
+  "ac_list1": "Registro rápido desde PC, tablet o móvil.",
+  "ac_list2": "Portal en línea para clientes con historial de servicios.",
+  "ac_list3": "Reportes y métricas en tiempo real para una mejor gestión.",
+  "why": {
+    "title": "¿Por qué elegir a",
+    "title_span": "GESHK?",
+    "desc": "En geshk trabajamos rápido y con calidad, paso a paso te ayudamos a digitalizar y optimizar tus operaciones con software a medida.",
+    "desc1": "No tienes que dar un salto al vacío, trabajamos con metas, y te mostramos avances cada semana, ya que si no lo ves, no existe."
+  },
+  "products_title": "Otros productos",
+  "products_subtitle": "Estamos preparando demos públicas, para que puedas probar nuestros productos.",
+  "products_cta": "Ver más",
+  "products_badge_soon": "Demo pronto",
+  "products_badge_ready": "Disponible",
+
+  "ac_short": "Gestión de clientes, vehículos y servicios para talleres.",
+
+  "sitag_desc": "Plataforma de trazabilidad y gestión operativa para fincas ganaderas (lotes, animales, servicios, ventas y métricas).",
+  "inv_desc": "Control de inventario multi-sede con alertas de stock, transferencias y reportes exportables.",
+
+  "target_audience": {
+    "title": "¿Para quién trabajamos?",
+    "subtitle": "Transformamos operaciones de empresas en Latinoamérica que necesitan software funcional, sin sobrecostos ni meses de espera.",
+    "audiences": [
+      {
+        "icon": "Wrench",
+        "title": "Talleres automotrices",
+        "description": "Gestión de clientes, vehículos y servicios con portal web para clientes."
+      },
+      {
+        "icon": "Trees",
+        "title": "Fincas ganaderas",
+        "description": "Trazabilidad de lotes, pesajes, servicios veterinarios y ventas."
+      },
+      {
+        "icon": "Store",
+        "title": "Comercios multi-sede",
+        "description": "Inventario en tiempo real, transferencias entre bodegas y reportes."
+      },
+      {
+        "icon": "Factory",
+        "title": "Operaciones complejas",
+        "description": "Software a medida para procesos únicos que no cubren sistemas genéricos."
+      }
+    ]
+  },
+
+  "problems_solution": {
+    "title": "¿Qué problemas resolvemos?",
+    "badge_problem": "Problema",
+    "badge_solution": "Solución",
+    "problems": [
+      {
+        "problem": "Operaciones manuales con Excel y papel",
+        "solution": "Software en la nube accesible desde cualquier dispositivo"
+      },
+      {
+        "problem": "Meses de desarrollo sin ver resultados",
+        "solution": "Entregas cada semana, ves el avance real"
+      },
+      {
+        "problem": "Sistemas genéricos que no se ajustan",
+        "solution": "Software diseñado para tu operación específica"
+      },
+      {
+        "problem": "Presupuestos elevados e inflexibles",
+        "solution": "Trabajo por fases, inviertes según tu capacidad"
+      }
+    ]
+  },
+
+  "how_we_work": {
+    "title": "¿Cómo trabajamos?",
+    "subtitle": "Proceso claro, entregas rápidas, sin sorpresas.",
+    "steps": [
+      {
+        "title": "Conversación inicial",
+        "description": "Definimos tu necesidad y alcance en una videollamada de 30 min."
+      },
+      {
+        "title": "Propuesta y arranque",
+        "description": "Recibes presupuesto y plan de trabajo. Comenzamos en días."
+      },
+      {
+        "title": "Entregas semanales",
+        "description": "Ves avances cada semana. Ajustamos sobre la marcha."
+      },
+      {
+        "title": "Lanzamiento",
+        "description": "Producto listo en 6-8 semanas. Soporte continuo incluido."
+      }
+    ]
+  },
+
+  "what_makes_different": {
+    "title": "¿Por qué somos diferentes?",
+    "differentiators": [
+      {
+        "icon": "Zap",
+        "title": "Rapidez real: 6-8 semanas",
+        "description": "No meses ni años. Entregas funcionales desde la semana 2."
+      },
+      {
+        "icon": "Eye",
+        "title": "Transparencia total",
+        "description": "Ves el avance cada semana. Si no lo ves, no existe."
+      },
+      {
+        "icon": "Target",
+        "title": "Especialización en Latinoamérica",
+        "description": "Entendemos las operaciones locales, horarios y cultura de trabajo."
+      },
+      {
+        "icon": "Shield",
+        "title": "Sin letra pequeña",
+        "description": "Presupuestos claros, sin costos ocultos ni ataduras contractuales."
+      }
+    ]
+  },
+
+  "cta_section": {
+    "title": "¿Listo para digitalizar tu operación?",
+    "subtitle": "Agenda una conversación de 30 minutos sin compromiso. Te mostramos cómo podemos ayudarte.",
+    "cta_whatsapp": "Hablar por WhatsApp",
+    "cta_contact": "Enviar mensaje"
+  }
+}

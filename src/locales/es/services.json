@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "title": "Soluciones tecnológicas a la medida",
+    "subtitle": "Construimos software y productos SaaS con foco en valor de negocio, velocidad y confiabilidad.",
+    "cta_contact": "Solicitar una reunión",
+    "cta_projects": "Ver proyectos",
+    "service": "Servicios",
+    "servicedesc": "Desde desarrollo de productos como servicio hasta software a medida, tenemos la capacidad de llevar tu proyecto a producción con éxito, utilizando las mejores prácticas y tecnologías actuales. Te asesoramos en elegir el enfoque correcto según tus necesidades.",
+    "feature1": "Desarrollo Web",
+    "feature2": "Desarrollo Móvil",
+    "feature3": "Soluciones en la Nube"
+  },
+  "categories": [
+    { "slug": "saas", "title": "SaaS a medida", "desc": "Diseñamos y desarrollamos productos SaaS modulares listos para escalar y facturar." },
+    { "slug": "custom-dev", "title": "Software a medida", "desc": "Sistemas internos, portales, automatizaciones y APIs adaptadas a tus procesos." },
+    { "slug": "ecommerce", "title": "E-commerce e integraciones", "desc": "Catálogo, pagos, logística, ERP/CRM y pasarelas para operaciones reales." },
+    { "slug": "cloud-devops", "title": "Cloud & DevOps", "desc": "Infraestructura, CI/CD, observabilidad y costos bajo control." },
+    { "slug": "data-dash", "title": "Datos y dashboards", "desc": "KPIs accionables, paneles operativos y analítica para decidir mejor." },
+    { "slug": "care", "title": "Mantenimiento & soporte", "desc": "Roadmap, mejoras continuas, seguridad y rendimiento en producción." }
+  ],
+  "method": {
+  "title": "Nuestra metodología",
+  "subtitle": "De idea a producción en 5 pasos, con entregables y tiempos claros.",
+  "steps": [
+    { "k": "discover", "title": "Descubrir", "desc": "Kickoff + mapa de riesgos y éxito. Documento de alcance y KPIs iniciales en 3–5 días." },
+    { "k": "design", "title": "Diseñar", "desc": "Arquitectura, UX y plan de iteraciones. Prototipo navegable (Figma) y API contract." },
+    { "k": "code", "title": "Construir", "desc": "Sprints cortos con demos quincenales, QA continuo y tablero de avance público." },
+    { "k": "launch", "title": "Lanzar", "desc": "Release controlado, checklist de seguridad, monitoreo y plan de rollback." },
+    { "k": "evolve", "title": "Evolucionar", "desc": "Ciclo de mejoras basado en métricas: performance, adopción y NPS." }
+  ]
+  },
+    "value": {
+      "title": "¿Qué servicio elegir?",
+      "webapp": {
+        "title": "Aplicaciones Web | GESHK",
+        "market": "Ideal para empresas que buscan sistemas robustos y accesibles desde cualquier navegador, sin depender de instalaciones en cada dispositivo.",
+        "description": "Creamos aplicaciones web personalizadas que permiten centralizar tus operaciones, mejorar la comunicación interna y ofrecer experiencias fluidas a tus usuarios. Desde paneles administrativos hasta plataformas SaaS completas, nuestras soluciones están diseñadas para crecer contigo y mantener el control de tu negocio en todo momento."
+      },
+      "website": {
+        "title": "Páginas Web | GESHK",
+        "market": "Pensado para negocios que necesitan presencia digital sólida y profesional, con diseño atractivo y optimización SEO.",
+        "description": "Diseñamos y desarrollamos páginas web modernas que reflejan la identidad de tu marca y transmiten confianza a tus clientes. Ya sea un sitio corporativo, un portafolio o una landing page de alto impacto, nuestras páginas están optimizadas para rendimiento, escalabilidad y conversión."
+      },
+      "mobile": {
+        "title": "Aplicaciones Móviles | GESHK",
+        "market": "La opción indicada para empresas que buscan estar presentes en el día a día de sus clientes, con acceso directo desde iOS y Android.",
+        "description": "Nuestras aplicaciones móviles permiten llevar tus servicios al bolsillo de tus usuarios. Con interfaces intuitivas y un enfoque en la experiencia de usuario, desarrollamos apps que potencian la interacción con tu marca, integrándose a tus procesos y sistemas actuales sin complicaciones."
+      },
+      "ai": {
+        "title": "Inteligencia Artificial & Automatización | GESHK",
+        "market": "Enfocado en negocios que buscan optimizar procesos, reducir tareas repetitivas y aprovechar datos en tiempo real.",
+        "description": "Integramos soluciones inteligentes que permiten automatizar flujos de trabajo, conectar diferentes sistemas y tomar decisiones basadas en datos. Desde recomendaciones personalizadas hasta análisis predictivos, te ayudamos a transformar la manera en que operas, generando más eficiencia y valor en tu día a día."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para empezar?",
+      "subtitle": "Agendemos una llamada para mapear el alcance y el impacto.",
+      "contact": "Hablar con el equipo",
+      "services": "Ver paquetes de trabajo"
+    }
+}

@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "title": "About",
+    "geshk": "GESHK",
+    "tagline": "Born at UTP. Today, your trusted technology partner.",
+    "intro": "We design and deliver custom software and SaaS platforms with a focus on reliability, scalability, and a seamless user experience that helps businesses operate with confidence.",
+    "cta": "See our projects",
+    "button": "Work with us"
+  },
+  "us" :{
+    "title": "Who are we?",
+    "desc": "We are a group of young Panamanians passionate about technology and software development. Founded in 2023 at the Technological University of Panama, GESHK started as a student initiative.",
+    "desc1": "Tired of seeing technology advance without small businesses being able to leverage it, we decided to take action.",
+    "desc2": "Today, we solve real problems by working hand in hand with our clients to understand their needs and design technological solutions that truly work. We are strategic partners committed to the success of each project."
+  },
+  "projects": {
+    "core": { 
+      "title": "GESHK Core", 
+      "desc": "A modular SaaS platform designed to accelerate business launches and centralize operations.",
+      "image": "/images/about/core.webp",
+      "alt": "GESHK Core in production"
+    },
+    "autoclient": { 
+      "title": "AutoClient", 
+      "desc": "Workshop and service management software that digitizes operations, from scheduling to billing.",
+      "image": "/images/about/autoclient.webp",
+      "alt": "AutoClient in production"
+    },
+    "guardian": { 
+      "title": "Guardian", 
+      "desc": "An e-commerce platform with product catalog, payments, and inventory tracking, tailored for growing businesses.",
+      "image": "/images/about/guardian.webp",
+      "alt": "Guardian in production"
+    },
+    "juventud_agro": { 
+      "title": "Juventud Agro", 
+      "desc": "Pilot platform that connects producers with markets, streamlining sales and improving traceability.",
+      "image": "/images/about/juventud-agro.webp",
+      "alt": "Juventud Agro in production"
+    }
+  },
+  "timeline": {
+    "title": "Our History",
+    "subtitle": "Milestones that reflect real capabilities: from prototypes to production deployments.",
+    "instruction": "Tap on the milestones to see more details.",
+    "items": [
+      { 
+        "q": "2023 Q4", 
+        "title": "Founded at UTP", 
+        "desc": "GESHK was born as a student initiative, building prototypes and testing early ideas in software architecture and SaaS."
+      },
+      { 
+        "q": "2024 Q2", 
+        "title": "First client projects", 
+        "desc": "We delivered our first tailored solutions, working hand in hand with small businesses to digitize their operations." 
+      },
+      { 
+        "q": "2024 Q4", 
+        "title": "SaaS in production", 
+        "desc": "We launched GESHK Core, enabling modular SaaS deployments in production environments with real clients." 
+      },
+      { 
+        "q": "2025 Q2", 
+        "title": "Integrations & Cloud expansion", 
+        "desc": "We strengthened our DevOps, cloud security, and system integrations to support enterprise-grade deployments." 
+      }
+    ]
+  },
+  "mv": {
+    "missionTitle": "Mission",
+    "mission": "Our mission is to design and build reliable, secure, and accessible technology that adapts to the real needs of our clients. We aim to deliver software that not only solves problems but also drives sustainable growth, simplifies operations, and enables companies to scale with confidence in a digital-first world.",
+    "visionTitle": "Vision",
+    "vision": "Our vision is to become a benchmark for SaaS innovation in Panama and LATAM, recognized for combining cutting-edge technology with operational excellence. We seek to empower organizations of all sizes with tools that accelerate their digital transformation, strengthen their competitiveness, and open opportunities in global markets."
+  },
+  "what": {
+    "title": "What we do?",
+    "paragraph": "We accompany businesses and startups from idea to operation: defining the architecture, building robust development, integrating systems, ensuring security, and managing reliable cloud deployments.",
+    "services": [
+      "Custom SaaS development",
+      "E-commerce platforms & integrations",
+      "Operational dashboards & analytics",
+      "Cloud infrastructure & DevOps",
+      "Security & compliance solutions"
+    ]
+  },
+  "cta": { 
+    "talk": "Let’s talk" 
+  }
+}

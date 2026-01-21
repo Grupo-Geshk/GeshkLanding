@@ -1,0 +1,19 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "David",
+			"country": {
+				"code": "PA",
+				"name": "Panama"
+			},
+			"subdivision": {
+				"code": "4",
+				"name": "Chiriquí Province"
+			},
+			"timezone": "America/Panama",
+			"latitude": 8.4273,
+			"longitude": -82.4309
+		},
+		"timestamp": 1759437813934
+	}
+}

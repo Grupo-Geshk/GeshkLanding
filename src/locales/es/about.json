@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "title": "Sobre",
+    "geshk": "GESHK",
+    "tagline": "Nacimos en la UTP. Hoy somos tu socio tecnológico de confianza.",
+    "intro": "Diseñamos y desarrollamos software a medida y productos SaaS con foco en confiabilidad, escalabilidad y una experiencia de usuario clara, pensada para resultados de negocio.",
+    "cta": "Ver proyectos",
+    "button": "Trabaja con nosotros"
+  },
+  "us" :{
+    "title": "¿Quiénes somos?",
+    "desc": "Somos unos jovenes panameños apasionados por la tecnología y el desarrollo de software. Fundada en 2023 en la Universidad Tecnológica de Panamá, GESHK nació como una iniciativa estudiantil.",
+    "desc1": "Cansados de ver la tecnología avanzar sin que las pequeñas empresas pudieran aprovecharla, decidimos actuar.",
+    "desc2": "Hoy resolvemos problemas reales, trabajando mano a mano con nuestros clientes para entender sus necesidades y diseñar soluciones tecnológicas que realmente funcionen. Somos socios estratégicos comprometidos con el éxito de cada proyecto."
+  },
+  "projects": {
+    "core": { 
+      "title": "GESHK Core", 
+      "desc": "Plataforma SaaS modular que acelera lanzamientos y centraliza operaciones.",
+        "image": "/images/about/core.webp",
+        "alt": "Paneles de GESHK Core en producción"
+    },
+    "autoclient": { 
+      "title": "AutoClient", 
+      "desc": "Sistema de gestión para talleres y servicios técnicos que digitaliza agendas, órdenes y facturación.",
+      "image": "/images/about/autoclient.webp",
+      "alt": "Paneles de AutoClient en producción"
+    },
+    "guardian": { 
+      "title": "Guardian", 
+      "desc": "E-commerce con catálogo, pagos integrados y control de inventario para negocios en crecimiento.",
+      "image": "/images/about/guardian.webp",
+      "alt": "Paneles de Guardian en producción"
+    },
+    "juventud_agro": { 
+      "title": "Juventud Agro", 
+      "desc": "Plataforma web para la capacitación y empoderamiento de jóvenes en el sector agropecuario.",
+      "image": "/images/about/juventud-agro.webp",
+      "alt": "Paneles de Juventud Agro en producción"
+    }
+  },
+  "timeline": {
+    "title": "Nuestra historia",
+    "subtitle": "Hitos que reflejan capacidades reales: de prototipos a despliegues en producción.",
+    "instruction": "Toca los hitos para ver más detalles.",
+    "items": [
+      { 
+        "q": "2023 Q4", 
+        "title": "Fundación en la UTP", 
+        "desc": "GESHK nace como iniciativa universitaria, desarrollando prototipos y probando ideas en software y SaaS." 
+      },
+      { 
+        "q": "2024 Q2", 
+        "title": "Primeros clientes", 
+        "desc": "Entregamos nuestras primeras soluciones a medida, ayudando a pequeñas empresas a digitalizar procesos." 
+      },
+      { 
+        "q": "2024 Q4", 
+        "title": "SaaS en producción", 
+        "desc": "Lanzamos GESHK Core, habilitando despliegues modulares en producción para clientes reales." 
+      },
+      { 
+        "q": "2025 Q2", 
+        "title": "Integraciones y nube", 
+        "desc": "Fortalecimos integraciones, seguridad y despliegues en la nube para operaciones de nivel empresarial." 
+      }
+    ]
+  },
+  "mv": {
+    "missionTitle": "Misión",
+    "mission": "Nuestra misión es diseñar y construir soluciones tecnológicas confiables, seguras y accesibles que se adapten a las necesidades reales de los negocios. Queremos que cada proyecto entregue valor medible: simplificar operaciones, mejorar la productividad y generar crecimiento sostenible para nuestros clientes.",
+    "visionTitle": "Visión",
+    "vision": "Nuestra visión es consolidarnos como un referente en soluciones SaaS en Panamá y LATAM, reconocidos por combinar innovación tecnológica con excelencia operativa. Aspiramos a impulsar la transformación digital de empresas de todos los tamaños, fortaleciendo su competitividad y creando oportunidades para integrarse a un mercado global."
+  },
+  "what": {
+    "title": "¿Qué hacemos?",
+    "paragraph": "Acompañamos a empresas y startups en todo el ciclo: desde la idea hasta la operación. Definimos la arquitectura, desarrollamos software robusto, integramos sistemas críticos, aseguramos la protección de datos y gestionamos despliegues confiables en la nube.",
+    "services": [
+      "SaaS a medida",
+      "E-commerce e integraciones",
+      "Paneles operativos y dashboards",
+      "Cloud & DevOps",
+      "Seguridad y cumplimiento"
+    ]
+  },
+  "cta": { 
+    "talk": "¿Hablamos?" 
+  }
+}
